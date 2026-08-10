@@ -1,0 +1,84 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">GiraeffleAeffle — Max's GitHub profile</title>
+  <desc id="desc">A warm dark banner with giraffe-inspired shapes, a civic skyline, and connected nodes.</desc>
+  <defs>
+    <linearGradient id="background" x1="45" y1="28" x2="1160" y2="346" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#18130F"/>
+      <stop offset="0.54" stop-color="#2A1D13"/>
+      <stop offset="1" stop-color="#101F20"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="355" y1="98" x2="837" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6C453"/>
+      <stop offset="0.58" stop-color="#F29E4C"/>
+      <stop offset="1" stop-color="#71C6A1"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(885 188) rotate(155) scale(380 252)">
+      <stop stop-color="#2A8C82" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#2A8C82" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#F8E6BD" stroke-opacity="0.045"/>
+    </pattern>
+    <clipPath id="roundedFrame">
+      <rect width="1200" height="360" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#roundedFrame)">
+    <rect width="1200" height="360" fill="url(#background)"/>
+    <rect width="1200" height="360" fill="url(#glow)"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+
+    <!-- Giraffe-inspired organic geometry -->
+    <path d="M-24 18C14-15 75-13 99 16C121 43 103 80 60 86C24 91-9 68-24 43V18Z" fill="#E29A3A" fill-opacity="0.19"/>
+    <path d="M92 99C118 75 161 77 180 105C200 133 184 168 148 174C114 179 82 154 79 126C78 116 83 107 92 99Z" fill="#F6C453" fill-opacity="0.12"/>
+    <path d="M-17 194C5 168 47 166 69 190C92 215 79 253 45 263C13 272-19 250-28 223C-31 212-27 202-17 194Z" fill="#E29A3A" fill-opacity="0.15"/>
+    <path d="M1056-12C1085-35 1132-28 1147 4C1162 34 1138 65 1103 65C1069 65 1045 37 1047 11C1047 2 1050-6 1056-12Z" fill="#E29A3A" fill-opacity="0.14"/>
+    <path d="M1142 87C1171 66 1214 78 1224 112C1235 145 1206 173 1171 168C1139 163 1120 131 1128 106C1130 98 1135 92 1142 87Z" fill="#F6C453" fill-opacity="0.12"/>
+
+    <!-- Proof / infrastructure network -->
+    <g stroke="#72C9A6" stroke-opacity="0.42" stroke-width="1.5">
+      <path d="M843 78L936 117L1024 77L1100 133L1052 221L947 245L862 199L843 78Z"/>
+      <path d="M936 117L947 245M843 78L1024 77L1052 221M862 199L936 117L1052 221M1024 77L947 245L1100 133"/>
+    </g>
+    <g fill="#8DE0BC">
+      <circle cx="843" cy="78" r="4"/>
+      <circle cx="936" cy="117" r="5"/>
+      <circle cx="1024" cy="77" r="4"/>
+      <circle cx="1100" cy="133" r="5"/>
+      <circle cx="1052" cy="221" r="4"/>
+      <circle cx="947" cy="245" r="5"/>
+      <circle cx="862" cy="199" r="4"/>
+    </g>
+    <g fill="#8DE0BC" opacity="0.18" filter="url(#softGlow)">
+      <circle cx="936" cy="117" r="18"/>
+      <circle cx="1100" cy="133" r="18"/>
+      <circle cx="947" cy="245" r="18"/>
+    </g>
+
+    <!-- Civic skyline -->
+    <g fill="#F8E6BD" fill-opacity="0.08" stroke="#F8E6BD" stroke-opacity="0.16">
+      <path d="M740 301V251H777V301"/>
+      <path d="M783 301V222H818V301"/>
+      <path d="M824 301V264H866V301"/>
+      <path d="M872 301V240H913V301"/>
+      <path d="M919 301V270H960V301"/>
+      <path d="M966 301V233H1004V301"/>
+      <path d="M1010 301V257H1046V301"/>
+      <path d="M1052 301V245H1098V301"/>
+      <path d="M736 301H1110"/>
+    </g>
+
+    <!-- Main copy -->
+    <text x="116" y="116" fill="#F6C453" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="600" letter-spacing="3">HELLO, I'M MAX</text>
+    <text x="112" y="182" fill="#FFF6E5" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="59" font-weight="760" letter-spacing="-2">GiraeffleAeffle</text>
+    <rect x="116" y="205" width="458" height="4" rx="2" fill="url(#accent)"/>
+    <text x="116" y="250" fill="#EBDCC4" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="450" letter-spacing="0.3">Civic systems · Zero-knowledge · Infrastructure</text>
+    <text x="116" y="282" fill="#BBAF9F" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="400">Building trustworthy software with a curious, practical edge.</text>
+
+    <rect x="1" y="1" width="1198" height="358" rx="27" stroke="#F6C453" stroke-opacity="0.16" stroke-width="2"/>
+  </g>
+</svg>
