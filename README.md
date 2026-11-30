@@ -26,7 +26,6 @@ I explore      →  intelligence · sovereignty · coordination · living system
 |:--:|---|---|
 | 🏛️ | **[stadtstack.eu](https://stadtstack.eu)** | Open civic data for municipalities: we collect what town councils publish, link papers into procedures and check that every statement comes from the original document. Apps, websites and AI assistants can build on it. |
 | 🎮 | **[Mecky game](https://spiel.stadtstack.eu)** | A playful way for kids and families to discover their town: what was built, what was decided, what changed, and what the future could look like. |
-| 📱 | **[Röbel App](https://www.roebel.app)** | A civic app for Röbel/Müritz (with [Röbel Labs](https://github.com/Roebel-Labs/Roebel-App)): taking part in local proposals and decisions. |
 
 Most of the data pipeline lives in private repositories for now; the open-source release is planned.
 
